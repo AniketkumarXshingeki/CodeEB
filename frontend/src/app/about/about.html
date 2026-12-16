@@ -1,1 +1,83 @@
-<p>about works!</p>
+<div class="min-h-screen bg-slate-950 px-6 py-12 text-white font-sans">
+  <main class="mx-auto max-w-5xl">
+    <header class="mb-10 text-center">
+      <p class="mb-3 text-xs font-black uppercase tracking-[0.35em] text-cyan-500">About Code Pinga</p>
+      <h1 class="text-4xl font-black tracking-tight md:text-6xl">A Multiplayer Bingo Battle</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-400 md:text-lg">
+        Code Pinga is a real-time grid game where players take turns calling numbers and race to complete
+        seven lines on their own bingo board.
+      </p>
+    </header>
+
+    <section class="mb-8 grid gap-6 md:grid-cols-3">
+      <article class="rounded-3xl border border-slate-800 bg-slate-900/70 p-6">
+        <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500 font-black text-slate-950">1</div>
+        <h2 class="text-lg font-black">Create or Join</h2>
+        <p class="mt-3 leading-7 text-slate-400">
+          Create a room and share its room ID, or enter an existing room ID to join a match.
+        </p>
+      </article>
+
+      <article class="rounded-3xl border border-slate-800 bg-slate-900/70 p-6">
+        <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500 font-black text-slate-950">2</div>
+        <h2 class="text-lg font-black">Prepare Your Board</h2>
+        <p class="mt-3 leading-7 text-slate-400">
+          The host chooses a 5x5, 6x6, 7x7, 8x8, 9x9, or 10x10 grid. Then every player selects a matching loadout.
+        </p>
+      </article>
+
+      <article class="rounded-3xl border border-slate-800 bg-slate-900/70 p-6">
+        <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500 font-black text-slate-950">3</div>
+        <h2 class="text-lg font-black">Call and Complete</h2>
+        <p class="mt-3 leading-7 text-slate-400">
+          When it is your turn, select a number from your grid and transmit it. Complete seven lines to win.
+        </p>
+      </article>
+    </section>
+
+    <section class="grid gap-6 md:grid-cols-5">
+      <article class="rounded-3xl border border-slate-800 bg-slate-900/70 p-6 md:col-span-3">
+        <h2 class="text-2xl font-black">How to Play</h2>
+        <ol class="mt-5 space-y-4 text-slate-300">
+          <li class="flex gap-4">
+            <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs font-black text-cyan-400">1</span>
+            <span>The host starts the match after all players are ready.</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs font-black text-cyan-400">2</span>
+            <span>Players receive a turn in random turn order. Only the player with the active turn can call a number.</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs font-black text-cyan-400">3</span>
+            <span>After you select a number, press <strong class="text-white">Transmit Selection</strong>. The number is marked on every player's matching grid.</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs font-black text-cyan-400">4</span>
+            <span>Complete rows, columns, or diagonals. Each fully marked line increases your line count.</span>
+          </li>
+          <li class="flex gap-4">
+            <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs font-black text-cyan-400">5</span>
+            <span>Be the first to reach <strong class="text-cyan-400">required number of lines</strong>. The match then announces the champion.</span>
+          </li>
+        </ol>
+      </article>
+
+      <aside class="rounded-3xl border border-cyan-500/30 bg-cyan-500/5 p-6 md:col-span-2">
+        <h2 class="text-xl font-black text-cyan-400">Quick Rules</h2>
+        <ul class="mt-5 space-y-4 text-sm leading-6 text-slate-300">
+          <li><strong class="text-white">Winning goal:</strong> required number of lines</li>
+          <li><strong class="text-white">Valid lines:</strong> horizontal, vertical, and diagonal</li>
+          <li><strong class="text-white">Turn order:</strong> randomly assigned when the match starts</li>
+          <li><strong class="text-white">Marking:</strong> called numbers are marked automatically on your board</li>
+          <li><strong class="text-white">Board choice:</strong> loadouts must match the host's selected grid size</li>
+        </ul>
+      </aside>
+    </section>
+
+    <footer class="mt-8 text-center">
+      <a href="/room" class="inline-flex rounded-2xl bg-cyan-500 px-8 py-4 text-sm font-black uppercase tracking-widest text-slate-950 transition hover:bg-white">
+        Enter the Lobby
+      </a>
+    </footer>
+  </main>
+</div>
